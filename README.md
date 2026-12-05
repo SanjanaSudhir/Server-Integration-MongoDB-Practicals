@@ -3,7 +3,7 @@
 **Student:** Sanjana Sudhir Ullal  
 **Register Number:** 2462360
 
-This project contains the 10 practical exercises from the CIA practical section, organized as separate files for use in Visual Studio Code.
+This project contains the 10 practical exercises from the CIA practical section, organized as separate files.
 
 ## Requirements
 - Visual Studio Code
