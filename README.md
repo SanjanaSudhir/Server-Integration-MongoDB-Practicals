@@ -9,21 +9,6 @@ This project contains the 10 practical exercises from the CIA practical section,
 - Visual Studio Code
 - Node.js 18 or later (for the JavaScript Fetch API exercises)
 
-## Open and run in VS Code
-1. Extract the ZIP file.
-2. Open the extracted `Server_Integration_MongoDB_Practicals` folder in VS Code (`File → Open Folder`).
-3. Open the VS Code terminal (`Terminal → New Terminal`).
-4. Check Node.js is installed:
-   ```bash
-   node --version
-   ```
-5. Run a JavaScript practical from the project root. For example:
-   ```bash
-   node practicals/q2_student_name_city.js
-   ```
-
-Run any of Q2–Q4 and Q6–Q10 in the same way, replacing the filename. Q1 is a JSON data file and Q5 is an XML document, so open those files in VS Code to inspect their contents.
-
 ## Practical files
 | Question | File |
 |---|---|
