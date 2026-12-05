@@ -1,26 +1,28 @@
-# Server Integration and MongoDB Connectivity – Practicals
+# Server Integration and MongoDB Connectivity
 
-**Student:** Sanjana Sudhir Ullal  
+**Name:** Sanjana Sudhir Ullal  
 **Register Number:** 2462360
 
-This project contains the 10 practical exercises from the CIA practical section, organized as separate files.
+## Practicals
 
-## Requirements
+This repository contains the practical programs completed for CIA 1.
+
+### Programs
+
+1. Create a JSON object with student details.
+2. Display student name and city using JavaScript.
+3. Convert JSON string into JavaScript object.
+4. Convert JavaScript object into JSON string.
+5. Create an XML document with student details.
+6. Fetch user details and display the name.
+7. Fetch user phone number.
+8. Fetch all users and display their names.
+9. Display company name and website.
+10. Fetch user details and handle errors.
+
+## Tools Used
 - Visual Studio Code
-- Node.js 18 or later (for the JavaScript Fetch API exercises)
-
-## Practical files
-| Question | File |
-|---|---|
-| Q1 – Student JSON object | `practicals/q1_student.json` |
-| Q2 – Display student name and city | `practicals/q2_student_name_city.js` |
-| Q3 – Parse JSON string | `practicals/q3_json_parse.js` |
-| Q4 – Convert object to JSON text | `practicals/q4_json_stringify.js` |
-| Q5 – Student XML document | `practicals/q5_student.xml` |
-| Q6 – Fetch user ID 1 and print name | `practicals/q6_fetch_user_name.js` |
-| Q7 – Fetch user ID 3 and print phone | `practicals/q7_fetch_user_phone.js` |
-| Q8 – Fetch all users and print names | `practicals/q8_fetch_all_names.js` |
-| Q9 – Fetch user ID 4 and print company and website | `practicals/q9_fetch_company_website.js` |
-| Q10 – Fetch user ID 1 with error handling | `practicals/q10_fetch_error_handling.js` |
-
-The Fetch API exercises require an internet connection to reach JSONPlaceholder.
+- JavaScript
+- JSON
+- XML
+- Node.js
